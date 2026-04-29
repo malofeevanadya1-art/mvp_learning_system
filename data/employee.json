@@ -1,0 +1,29 @@
+[
+  {
+    "id": "emp_1",
+    "name": "Ivan",
+    "role": "data_analyst",
+    "skills": {
+      "python": 2,
+      "data_analysis": 2
+    }
+  },
+  {
+    "id": "emp_2",
+    "name": "Anna",
+    "role": "data_analyst",
+    "skills": {
+      "python": 3,
+      "data_analysis": 3
+    }
+  },
+  {
+    "id": "emp_3",
+    "name": "Sergey",
+    "role": "business_analyst",
+    "skills": {
+      "python": 1,
+      "data_analysis": 2
+    }
+  }
+]

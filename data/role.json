@@ -1,0 +1,10 @@
+{
+  "data_analyst": {
+    "python": 3,
+    "data_analysis": 4
+  },
+  "business_analyst": {
+    "python": 1,
+    "data_analysis": 3
+  }
+}
